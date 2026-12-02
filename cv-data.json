@@ -77,9 +77,9 @@
   "keyProjects": [
     {
       "title": "Kenyan Misinformation Detector",
-      "stack": "Python • AfroXLMR-Base • NLP",
-      "project url": "https://github.com/K-Caxton/Kenyan-Misinformation-Detector",
-      "app url": "https://k-caxton-kenyan-misinformation-detector-appapp-wspipe.streamlit.app/",
+      "stack": "Python • AfroXLMR-Base • NLP • Streamlit",
+      "url": "https://github.com/K-Caxton/Kenyan-Misinformation-Detector",
+      "appUrl": "https://k-caxton-kenyan-misinformation-detector-appapp-wspipe.streamlit.app/",
       "description": "Fine-tuned an AfroXLMR-Base transformer classifier in Python to detect political misinformation across multilingual Kenyan social media posts written in English, Kiswahili, and Sheng."
     },
     {

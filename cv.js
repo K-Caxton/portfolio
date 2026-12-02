@@ -225,12 +225,17 @@ function renderSkills(skills) {
 function renderProjects(projects) {
     const items = projects.map((project) => {
         const title = project.title || project.name || "";
+        const appUrl = project.appUrl || project["app url"] || "";
         const heading = link(project.url, title) || escapeHTML(title);
+        const appLink = appUrl
+            ? `<p><strong>Live App:</strong> ${link(appUrl, displayURL(appUrl))}</p>`
+            : "";
 
         return `
             <article class="cv-item">
                 ${heading ? `<h3>${heading}</h3>` : ""}
                 ${project.stack ? `<p><strong>${escapeHTML(project.stack)}</strong></p>` : ""}
+                ${appLink}
                 ${tag("p", project.description)}
             </article>
         `;

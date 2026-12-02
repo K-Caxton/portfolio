@@ -10,4 +10,8 @@ Personal portfolio site that automatically pulls my GitHub repositories into the
 
 **https://k-caxton.github.io/portfolio/cv.html**
 
+## Live Streamlit app sites
+
+Misinformation-detector: **https://k-caxton-kenyan-misinformation-detector-appapp-wspipe.streamlit.app/**
+
  
