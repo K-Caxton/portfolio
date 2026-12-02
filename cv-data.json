@@ -92,7 +92,7 @@
       "title": "Customer Churn Prediction System",
       "stack": "Python • Scikit-learn • Streamlit",
       "url": "https://github.com/K-Caxton/Customer-Churn-Prediction-System",
-      "appURL": "https://k-caxton-customer-churn-prediction-system-appapp-iubwnk.streamlit.app/",
+      "appUrl": "https://k-caxton-customer-churn-prediction-system-appapp-iubwnk.streamlit.app/",
       "description": "Engineered and evaluated multiple classification models (including Logistic Regression) in Scikit-learn to predict high-risk customer churn, deploying the final pipeline as an interactive Streamlit web application."
     },
     {
